@@ -50,10 +50,7 @@ By completing this lab, participants will be able to:
     ![](./media/image3.png)
 
 5.  On the Connection Dialog, enter the **Server Name** as the **Public
-    IP address** of the VM that you have copied earlier followed by a
-    comma and default port number (1433). You can see the example below:
-
-    **Your Public IP address,1433**
+    IP address** of the VM that you have copied earlier. You can see the example below:
 
     ![](./media/image4.png)
 
