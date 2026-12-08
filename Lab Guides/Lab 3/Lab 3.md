@@ -64,7 +64,7 @@ By the end of this lab, participants will be able to:
 
     - **Virtual machine Name**: +++azuresqlvm@lab.LabInstance.Id+++
 
-    - **Region**: **Canada Central**
+    - **Region**: **East US**
 
     - **Availability options** – *Availability zone*.
 
