@@ -34,8 +34,8 @@ By completing this lab, participants will be able to:
 
 1. On the Connection Dialog, enter the **Server Name** as the **Public IP address** of the VM that you have copied earlier followed by a comma and default port number (1433). You can see the example below:
 
-
-### Your Public IP address,1433
+5.  On the Connection Dialog, enter the **Server Name** as the **Public
+    IP address** of the VM that you have copied earlier. You can see the example below:
 
     ![](https://raw.githubusercontent.com/technofocus-pte/sqlaidevlprdepth/refs/heads/December-2026/Lab%20Guides/Lab%204/media/image4.png)
 
